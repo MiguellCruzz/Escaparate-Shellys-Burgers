@@ -51,7 +51,7 @@ Shelly's hace smash burgers en Ciudad Real y no tenía web: la carta vivía en I
 <p align="center">
   <img src="assets/recorrido.gif" alt="Recorrido por Shelly&#x27;s Burgers" width="92%">
   <br>
-  <sub>Recorrido de medio minuto. <a href="assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
+  <sub>Recorrido de medio minuto. <a href="https://miguellcruzz.github.io/Escaparate-Shellys-Burgers/assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
 </p>
 
 > [!NOTE]
